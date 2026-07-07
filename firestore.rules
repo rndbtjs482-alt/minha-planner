@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // planners 컬렉션의 문서만 읽기/쓰기 허용 (다른 데이터는 모두 차단)
+    // 로그인 없이 가족이 링크만으로 쓰는 구조라 planners만 열어둡니다.
+    // 링크(플래너 ID)를 아는 사람만 접근 가능하니, ID를 예측하기 어렵게
+    // 만들고 싶다면 ?planner=minha-x7k2 처럼 뒤에 랜덤 글자를 붙이세요.
+    match /planners/{plannerId} {
+      allow read, write: if true;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
