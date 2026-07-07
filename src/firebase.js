@@ -11,12 +11,13 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "여기에_붙여넣기",
-  authDomain: "여기에_붙여넣기.firebaseapp.com",
-  projectId: "여기에_붙여넣기",
-  storageBucket: "여기에_붙여넣기.appspot.com",
-  messagingSenderId: "여기에_붙여넣기",
-  appId: "여기에_붙여넣기",
+  apiKey: "AIzaSyCdUuoQ1ukXIukWs8vmhry53BEkGewAQxQ",
+  authDomain: "minha-planner.firebaseapp.com",
+  projectId: "minha-planner",
+  storageBucket: "minha-planner.firebasestorage.app",
+  messagingSenderId: "1009943999467",
+  appId: "1:1009943999467:web:7fed985852e6948b3fdfae",
+  measurementId: "G-D87H8QV92C"
 };
 
 // 설정을 아직 안 붙여넣었으면 안내 화면을 보여주기 위한 플래그
